@@ -96,7 +96,7 @@
     "firstSeen": "2026-09-05"
   },
   "movie:10048": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:1005031": {
@@ -876,7 +876,7 @@
     "firstSeen": "2026-11-23"
   },
   "movie:10385": {
-    "active": true,
+    "active": false,
     "firstSeen": "2026-10-04"
   },
   "movie:1038515": {
@@ -986,6 +986,10 @@
   "movie:1043678": {
     "active": true,
     "firstSeen": null
+  },
+  "movie:1043808": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:1043816": {
     "active": true,
@@ -2236,7 +2240,7 @@
     "firstSeen": "2026-09-04"
   },
   "movie:1110090": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:1110586": {
@@ -2784,12 +2788,16 @@
     "firstSeen": null
   },
   "movie:114718": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:1147400": {
     "active": true,
     "firstSeen": null
+  },
+  "movie:1147411": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:1147546": {
     "active": true,
@@ -2826,6 +2834,10 @@
   "movie:1148969": {
     "active": true,
     "firstSeen": null
+  },
+  "movie:114929": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:1149381": {
     "active": true,
@@ -3266,6 +3278,10 @@
   "movie:1175526": {
     "active": true,
     "firstSeen": null
+  },
+  "movie:1175785": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:1175942": {
     "active": true,
@@ -4735,6 +4751,10 @@
     "active": true,
     "firstSeen": null
   },
+  "movie:1270339": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:1270880": {
     "active": true,
     "firstSeen": null
@@ -4758,6 +4778,10 @@
   "movie:1273049": {
     "active": true,
     "firstSeen": null
+  },
+  "movie:1274214": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:1274706": {
     "active": true,
@@ -5106,6 +5130,10 @@
   "movie:1302916": {
     "active": true,
     "firstSeen": "2026-11-16"
+  },
+  "movie:1303087": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:1303162": {
     "active": true,
@@ -5935,6 +5963,10 @@
     "active": true,
     "firstSeen": null
   },
+  "movie:1379537": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:1379877": {
     "active": true,
     "firstSeen": "2026-09-05"
@@ -6116,7 +6148,7 @@
     "firstSeen": null
   },
   "movie:13920": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:1392402": {
@@ -6274,6 +6306,10 @@
   "movie:1402135": {
     "active": true,
     "firstSeen": null
+  },
+  "movie:1402181": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:1402698": {
     "active": true,
@@ -6686,6 +6722,10 @@
   "movie:1431068": {
     "active": true,
     "firstSeen": "2026-09-04"
+  },
+  "movie:1431735": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:1432631": {
     "active": true,
@@ -7115,6 +7155,10 @@
     "active": true,
     "firstSeen": "2026-09-04"
   },
+  "movie:1478484": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:1480387": {
     "active": true,
     "firstSeen": "2026-09-04"
@@ -7254,6 +7298,10 @@
   "movie:1493": {
     "active": true,
     "firstSeen": "2026-09-05"
+  },
+  "movie:1494468": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:1495110": {
     "active": true,
@@ -7555,6 +7603,10 @@
     "active": true,
     "firstSeen": "2026-11-01"
   },
+  "movie:1532787": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:1532795": {
     "active": true,
     "firstSeen": null
@@ -7823,6 +7875,10 @@
     "active": true,
     "firstSeen": null
   },
+  "movie:1567975": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:1570282": {
     "active": true,
     "firstSeen": null
@@ -7895,6 +7951,10 @@
     "active": true,
     "firstSeen": null
   },
+  "movie:1581": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:1581099": {
     "active": true,
     "firstSeen": null
@@ -7963,6 +8023,10 @@
     "active": true,
     "firstSeen": null
   },
+  "movie:1588626": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:1588838": {
     "active": true,
     "firstSeen": "2026-09-05"
@@ -7994,6 +8058,10 @@
   "movie:1591516": {
     "active": true,
     "firstSeen": "2026-09-05"
+  },
+  "movie:1591961": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:1592": {
     "active": false,
@@ -8206,6 +8274,10 @@
   "movie:1616674": {
     "active": true,
     "firstSeen": null
+  },
+  "movie:1616675": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:1616687": {
     "active": true,
@@ -8603,6 +8675,10 @@
     "active": true,
     "firstSeen": null
   },
+  "movie:1677118": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:1677550": {
     "active": true,
     "firstSeen": null
@@ -8666,6 +8742,10 @@
   "movie:1688804": {
     "active": true,
     "firstSeen": "2026-09-04"
+  },
+  "movie:1689716": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:16907": {
     "active": true,
@@ -8855,6 +8935,14 @@
     "active": true,
     "firstSeen": null
   },
+  "movie:1730388": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
+  "movie:1732479": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:173341": {
     "active": true,
     "firstSeen": "2026-09-27"
@@ -9015,6 +9103,10 @@
     "active": true,
     "firstSeen": null
   },
+  "movie:177": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:1770859": {
     "active": true,
     "firstSeen": "2026-09-20"
@@ -9050,6 +9142,10 @@
   "movie:1780005": {
     "active": true,
     "firstSeen": "2026-10-25"
+  },
+  "movie:1780359": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:178352": {
     "active": true,
@@ -9195,6 +9291,10 @@
     "active": true,
     "firstSeen": "2026-11-08"
   },
+  "movie:1818957": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:1819": {
     "active": true,
     "firstSeen": "2026-09-20"
@@ -9222,6 +9322,10 @@
   "movie:1824177": {
     "active": true,
     "firstSeen": "2026-11-30"
+  },
+  "movie:1824685": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:182745": {
     "active": true,
@@ -9251,12 +9355,16 @@
     "active": true,
     "firstSeen": null
   },
-  "movie:184323": {
+  "movie:1841173": {
     "active": true,
+    "firstSeen": "2026-12-07"
+  },
+  "movie:184323": {
+    "active": false,
     "firstSeen": null
   },
   "movie:1846207": {
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-30"
   },
   "movie:18480": {
@@ -9440,7 +9548,7 @@
     "firstSeen": null
   },
   "movie:195589": {
-    "active": true,
+    "active": false,
     "firstSeen": "2026-09-04"
   },
   "movie:19581": {
@@ -9558,6 +9666,10 @@
   "movie:203232": {
     "active": true,
     "firstSeen": null
+  },
+  "movie:2034": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:203801": {
     "active": true,
@@ -9770,6 +9882,10 @@
   "movie:213917": {
     "active": true,
     "firstSeen": "2026-09-05"
+  },
+  "movie:214139": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:214756": {
     "active": true,
@@ -10223,6 +10339,10 @@
     "active": true,
     "firstSeen": "2026-09-04"
   },
+  "movie:253006": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:253050": {
     "active": true,
     "firstSeen": "2026-09-27"
@@ -10523,6 +10643,10 @@
     "active": true,
     "firstSeen": "2026-09-04"
   },
+  "movie:274167": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:274326": {
     "active": true,
     "firstSeen": null
@@ -10567,6 +10691,10 @@
     "active": true,
     "firstSeen": null
   },
+  "movie:277154": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:277396": {
     "active": true,
     "firstSeen": null
@@ -10583,6 +10711,10 @@
     "active": true,
     "firstSeen": "2026-10-11"
   },
+  "movie:278184": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:278193": {
     "active": true,
     "firstSeen": null
@@ -10590,6 +10722,10 @@
   "movie:278364": {
     "active": true,
     "firstSeen": "2026-09-27"
+  },
+  "movie:2787": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:278914": {
     "active": true,
@@ -10636,7 +10772,7 @@
     "firstSeen": null
   },
   "movie:281957": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:282035": {
@@ -10686,6 +10822,10 @@
   "movie:285198": {
     "active": true,
     "firstSeen": null
+  },
+  "movie:285208": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:285245": {
     "active": true,
@@ -10856,7 +10996,7 @@
     "firstSeen": "2026-09-04"
   },
   "movie:296100": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:296690": {
@@ -10916,7 +11056,7 @@
     "firstSeen": "2026-09-27"
   },
   "movie:300669": {
-    "active": true,
+    "active": false,
     "firstSeen": "2026-09-04"
   },
   "movie:300671": {
@@ -11131,6 +11271,10 @@
     "active": true,
     "firstSeen": null
   },
+  "movie:319295": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:319592": {
     "active": true,
     "firstSeen": null
@@ -11183,6 +11327,10 @@
     "active": true,
     "firstSeen": "2026-09-27"
   },
+  "movie:323272": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:323674": {
     "active": true,
     "firstSeen": null
@@ -11232,7 +11380,7 @@
     "firstSeen": null
   },
   "movie:325133": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:325138": {
@@ -11495,6 +11643,10 @@
     "active": true,
     "firstSeen": "2026-09-04"
   },
+  "movie:338006": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:338043": {
     "active": true,
     "firstSeen": null
@@ -11554,6 +11706,10 @@
   "movie:34016": {
     "active": true,
     "firstSeen": null
+  },
+  "movie:340402": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:340487": {
     "active": true,
@@ -11704,7 +11860,7 @@
     "firstSeen": "2026-09-04"
   },
   "movie:34803": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:348035": {
@@ -12180,7 +12336,7 @@
     "firstSeen": null
   },
   "movie:376660": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:376812": {
@@ -12324,7 +12480,7 @@
     "firstSeen": "2026-09-04"
   },
   "movie:38700": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:387054": {
@@ -12564,7 +12720,7 @@
     "firstSeen": null
   },
   "movie:399360": {
-    "active": true,
+    "active": false,
     "firstSeen": "2026-09-05"
   },
   "movie:399361": {
@@ -12963,6 +13119,10 @@
     "active": true,
     "firstSeen": null
   },
+  "movie:418029": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:418223": {
     "active": true,
     "firstSeen": null
@@ -12994,6 +13154,10 @@
   "movie:419635": {
     "active": true,
     "firstSeen": null
+  },
+  "movie:419680": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:419700": {
     "active": true,
@@ -13068,7 +13232,7 @@
     "firstSeen": "2026-10-25"
   },
   "movie:424694": {
-    "active": true,
+    "active": false,
     "firstSeen": "2026-09-04"
   },
   "movie:42474": {
@@ -13092,7 +13256,7 @@
     "firstSeen": "2026-09-04"
   },
   "movie:425186": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:4253": {
@@ -13251,6 +13415,10 @@
     "active": true,
     "firstSeen": "2026-09-04"
   },
+  "movie:430474": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:430780": {
     "active": true,
     "firstSeen": null
@@ -13271,9 +13439,17 @@
     "active": true,
     "firstSeen": null
   },
+  "movie:431580": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:431626": {
     "active": true,
     "firstSeen": "2026-09-27"
+  },
+  "movie:432383": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:432527": {
     "active": true,
@@ -13556,7 +13732,7 @@
     "firstSeen": null
   },
   "movie:443463": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:4435": {
@@ -13660,7 +13836,7 @@
     "firstSeen": null
   },
   "movie:44896": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:44897": {
@@ -13738,6 +13914,10 @@
   "movie:450823": {
     "active": true,
     "firstSeen": null
+  },
+  "movie:450836": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:451": {
     "active": true,
@@ -13847,6 +14027,10 @@
     "active": true,
     "firstSeen": null
   },
+  "movie:455980": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:456193": {
     "active": true,
     "firstSeen": null
@@ -13900,7 +14084,7 @@
     "firstSeen": "2026-09-05"
   },
   "movie:458131": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:458156": {
@@ -14368,7 +14552,7 @@
     "firstSeen": null
   },
   "movie:476968": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:477033": {
@@ -14484,7 +14668,7 @@
     "firstSeen": "2026-09-04"
   },
   "movie:482373": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:482416": {
@@ -15124,7 +15308,7 @@
     "firstSeen": null
   },
   "movie:50546": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:505600": {
@@ -16328,8 +16512,8 @@
     "firstSeen": null
   },
   "movie:551024": {
-    "active": false,
-    "firstSeen": "2026-09-04"
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:551115": {
     "active": true,
@@ -16392,7 +16576,7 @@
     "firstSeen": null
   },
   "movie:553604": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:553644": {
@@ -17447,6 +17631,10 @@
     "active": true,
     "firstSeen": "2026-09-05"
   },
+  "movie:5951": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:595280": {
     "active": true,
     "firstSeen": null
@@ -17878,6 +18066,10 @@
   "movie:615177": {
     "active": true,
     "firstSeen": null
+  },
+  "movie:615457": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:615466": {
     "active": true,
@@ -18692,7 +18884,7 @@
     "firstSeen": null
   },
   "movie:646207": {
-    "active": true,
+    "active": false,
     "firstSeen": "2026-09-04"
   },
   "movie:646380": {
@@ -19355,6 +19547,10 @@
     "active": true,
     "firstSeen": null
   },
+  "movie:675445": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:675592": {
     "active": true,
     "firstSeen": "2026-09-05"
@@ -19848,7 +20044,7 @@
     "firstSeen": null
   },
   "movie:71": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:710451": {
@@ -19900,7 +20096,7 @@
     "firstSeen": null
   },
   "movie:71670": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:716810": {
@@ -20595,6 +20791,10 @@
     "active": true,
     "firstSeen": null
   },
+  "movie:752623": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:752885": {
     "active": true,
     "firstSeen": "2026-09-05"
@@ -20644,7 +20844,7 @@
     "firstSeen": null
   },
   "movie:7552": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:755328": {
@@ -20794,6 +20994,10 @@
   "movie:760969": {
     "active": true,
     "firstSeen": null
+  },
+  "movie:76116": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:761163": {
     "active": true,
@@ -21219,6 +21423,10 @@
     "active": true,
     "firstSeen": "2026-09-04"
   },
+  "movie:785429": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "movie:785457": {
     "active": true,
     "firstSeen": null
@@ -21350,6 +21558,10 @@
   "movie:790142": {
     "active": true,
     "firstSeen": null
+  },
+  "movie:79040": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:79048": {
     "active": true,
@@ -21944,7 +22156,7 @@
     "firstSeen": "2026-09-04"
   },
   "movie:826": {
-    "active": true,
+    "active": false,
     "firstSeen": "2026-09-04"
   },
   "movie:826241": {
@@ -21952,7 +22164,7 @@
     "firstSeen": "2026-09-05"
   },
   "movie:826510": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:826740": {
@@ -23216,7 +23428,7 @@
     "firstSeen": null
   },
   "movie:8961": {
-    "active": true,
+    "active": false,
     "firstSeen": "2026-09-05"
   },
   "movie:896248": {
@@ -23536,7 +23748,7 @@
     "firstSeen": null
   },
   "movie:923857": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:923939": {
@@ -23776,7 +23988,7 @@
     "firstSeen": "2026-09-05"
   },
   "movie:937753": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:9383": {
@@ -24152,7 +24364,7 @@
     "firstSeen": null
   },
   "movie:9620": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:962108": {
@@ -24340,7 +24552,7 @@
     "firstSeen": null
   },
   "movie:9737": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:973921": {
@@ -24392,7 +24604,7 @@
     "firstSeen": null
   },
   "movie:9766": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:9767": {
@@ -24420,7 +24632,7 @@
     "firstSeen": null
   },
   "movie:978": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "movie:978696": {
@@ -24570,6 +24782,10 @@
   "movie:985883": {
     "active": true,
     "firstSeen": null
+  },
+  "movie:985939": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "movie:986097": {
     "active": true,
@@ -25224,7 +25440,7 @@
     "firstSeen": null
   },
   "tv:104810": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "tv:104999": {
@@ -29603,6 +29819,10 @@
     "active": true,
     "firstSeen": null
   },
+  "tv:222365": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "tv:222559": {
     "active": true,
     "firstSeen": null
@@ -30274,6 +30494,10 @@
   "tv:233722": {
     "active": true,
     "firstSeen": null
+  },
+  "tv:233732": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "tv:233750": {
     "active": true,
@@ -32299,6 +32523,10 @@
     "active": true,
     "firstSeen": null
   },
+  "tv:281722": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "tv:281794": {
     "active": true,
     "firstSeen": null
@@ -32647,6 +32875,10 @@
     "active": true,
     "firstSeen": null
   },
+  "tv:288672": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "tv:288908": {
     "active": true,
     "firstSeen": null
@@ -32898,6 +33130,10 @@
   "tv:29451": {
     "active": true,
     "firstSeen": null
+  },
+  "tv:294607": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "tv:294611": {
     "active": true,
@@ -33919,6 +34155,10 @@
     "active": true,
     "firstSeen": "2026-11-01"
   },
+  "tv:334379": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "tv:334382": {
     "active": true,
     "firstSeen": "2026-09-27"
@@ -33926,6 +34166,10 @@
   "tv:334552": {
     "active": true,
     "firstSeen": "2026-09-27"
+  },
+  "tv:334629": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "tv:334700": {
     "active": true,
@@ -34055,9 +34299,21 @@
     "active": true,
     "firstSeen": "2026-11-23"
   },
+  "tv:340516": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "tv:340615": {
     "active": true,
     "firstSeen": "2026-11-30"
+  },
+  "tv:340862": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
+  "tv:341091": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "tv:341109": {
     "active": true,
@@ -34107,6 +34363,14 @@
     "active": true,
     "firstSeen": "2026-11-23"
   },
+  "tv:342265": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
+  "tv:342322": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "tv:342640": {
     "active": true,
     "firstSeen": "2026-11-30"
@@ -34119,9 +34383,21 @@
     "active": true,
     "firstSeen": null
   },
+  "tv:343596": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
   "tv:343634": {
     "active": true,
     "firstSeen": "2026-11-30"
+  },
+  "tv:343798": {
+    "active": true,
+    "firstSeen": "2026-12-07"
+  },
+  "tv:343955": {
+    "active": true,
+    "firstSeen": "2026-12-07"
   },
   "tv:3474": {
     "active": true,
@@ -34144,7 +34420,7 @@
     "firstSeen": null
   },
   "tv:35935": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "tv:36162": {
@@ -34700,7 +34976,7 @@
     "firstSeen": "2026-09-04"
   },
   "tv:62643": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "tv:62806": {
@@ -35068,7 +35344,7 @@
     "firstSeen": null
   },
   "tv:67202": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "tv:67264": {
@@ -37060,7 +37336,7 @@
     "firstSeen": null
   },
   "tv:87548": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "tv:87553": {
@@ -37788,7 +38064,7 @@
     "firstSeen": null
   },
   "tv:94614": {
-    "active": true,
+    "active": false,
     "firstSeen": null
   },
   "tv:94625": {
